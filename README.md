@@ -1,3 +1,3 @@
 # Augment
 
-An experiemental set of utilities for working with web components.
+An experimental set of utilities for working with web components.

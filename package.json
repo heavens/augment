@@ -16,7 +16,9 @@
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "check": "tsc -p tsconfig.json --noEmit",
-    "test": "npm run build && node --test test/index.test.mjs"
+    "test": "npm run build && node --test test/index.test.mjs",
+    "test:build": "tsc -p tsconfig.test.json",
+    "test:browser": "npm run test:build && python -m http.server 8080 --bind 127.0.0.1"
   },
   "devDependencies": {
     "typescript": "^7.0.2"
