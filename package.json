@@ -2,7 +2,7 @@
   "name": "augment",
   "version": "0.0.0",
   "private": true,
-  "description": "Small, dependency-free tools for building native Web Components.",
+  "description": "Experimental utilities for working with web components automagically.",
   "type": "module",
   "exports": {
     ".": {
